@@ -57,6 +57,6 @@ Relatório interativo com KPIs de receita, custos e lucro.
 
 📬 Contato
 
-🔗 LinkedIn
+🔗 LinkedIn - https://www.linkedin.com/in/tiago-antuness/
 
-📧 seuemail@email.com
+📧 tiagos.antuness@gmail.com
