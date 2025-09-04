@@ -11,14 +11,14 @@ Em transição para Dados com foco em Análise e Engenharia.
 
 Objetivo: aplicar insights baseados em dados para negócios e, em breve, construir pipelines escaláveis em cloud.
 
-📂 Estrutura do Portfólio
-data-analytics-portfolio/
-│
-├── sql/                # Projetos em SQL (consultas, joins, KPIs)
-├── python/             # Análises com Python (pandas, numpy, matplotlib)
-├── powerbi/            # Dashboards Power BI (prints + arquivos .pbix)
-├── certifications/     # Certificados em PDF (Google, Azure DP-900, AWS etc.)
-└── README.md           # Este arquivo
+📂 Estrutura do Portfólio  
+data-analytics-portfolio/  
+│  
+├── sql/                # Projetos em SQL (consultas, joins, KPIs)  
+├── python/             # Análises com Python (pandas, numpy, matplotlib)  
+├── powerbi/            # Dashboards Power BI (prints + arquivos .pbix)  
+├── certifications/     # Certificados em PDF (Google, Azure DP-900, AWS etc.)  
+└── README.md           # Este arquivo  
 
 📘 Projetos
 🔹 SQL
@@ -37,7 +37,7 @@ Limpeza e visualização de dataset de filmes com Pandas e Matplotlib.
 Dashboard de Vendas Financeiro
 Relatório interativo com KPIs de receita, custos e lucro.
 
-(⚠️ Conforme eu avançar no roadmap, novos projetos serão adicionados aqui.)
+(⚠️ Conforme avançar no roadmap, novos projetos serão adicionados aqui.)
 
 🏆 Certificações
 
