@@ -5,7 +5,7 @@ Aqui você vai encontrar minha jornada de transição de Infraestrutura para Dad
 
 🧩 Sobre mim
 
-Ex-Pleno em Infraestrutura de TI (último salário: R$8k – São Luís/MA).
+Ex-Pleno em Infraestrutura de TI (São Luís/MA).
 
 Em transição para Dados com foco em Análise e Engenharia.
 
